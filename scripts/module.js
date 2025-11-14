@@ -1,7 +1,7 @@
-Hooks.once('init', async function() {
+import { setupAnimationHooks } from "./hooks.js";
 
-});
+Hooks.once("init", async function () {});
 
-Hooks.once('ready', async function() {
-
+Hooks.once("ready", async function () {
+  setupAnimationHooks();
 });
